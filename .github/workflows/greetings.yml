@@ -12,7 +12,7 @@ permissions: {}
 jobs:
   greetings:
     if: ${{ github.event_name == 'issues' || (github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]') }}
-    uses: hoverkraft-tech/ci-github-common/.github/workflows/greetings.yml@33462c06bcbbd9144d7f661929e61953604b444d # 4.3.2
+    uses: hoverkraft-tech/ci-github-common/.github/workflows/greetings.yml@ab5ca248ec48a35ec4dff02cb46bfab11b04acf1 # 6.0.1
     permissions:
       contents: read
       issues: write
